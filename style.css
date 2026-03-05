@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    background-color: #eeeeee;
+}
+
+/* контейнер */
+main {
+    width: 70%;
+    margin: auto;
+    padding: 20px;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+
+    background-color: white;
+}
+
+/* заголовок */
+h1 {
+    width: 100%;
+    text-align: center;
+}
+
+/* карточки */
+.photo {
+    width: calc(50% - 20px);
+    height: 200px;
+
+    background-color: orange;
+
+    background-position: center;
+    background-size: cover;
+
+    display: flex;
+    align-items: flex-start;
+    padding: 10px;
+
+    transition: 0.3s;
+}
+
+/* hover эффект */
+.photo:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* картинки */
+.photo1 {
+    background-image: url(img/e7.png);
+}
+
+.photo2 {
+    background-image: url(img/e7.png);
+}
+
+.photo3 {
+    background-image: url(img/e7.png);
+}
+
+.photo4 {
+    background-image: url(img/e7.png);
+}
+
+.photo5 {
+    background-image: url(img/e7.png);
+}
+
+.photo6 {
+    background-image: url(img/e7.png);
+}
+
+/* кнопка */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+
+    background-color: orange;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 8px;
+
+    margin-top: 20px;
+
+    transition: 0.3s;
+}
+
+/* hover кнопки */
+.btn:hover {
+    background-color: darkorange;
+    transform: scale(1.05);
+}
